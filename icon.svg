@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="PoliConvert">
+  <rect width="512" height="512" rx="96" fill="#14264C"/>
+  <g fill="none" stroke="#C9A227" stroke-width="34" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M116 196 H372"/>
+    <path d="M316 140 L376 196 L316 252"/>
+    <path d="M396 316 H140"/>
+    <path d="M196 260 L136 316 L196 372"/>
+  </g>
+  <circle cx="116" cy="196" r="17" fill="#FAF7F0"/>
+  <circle cx="396" cy="316" r="17" fill="#FAF7F0"/>
+</svg>
